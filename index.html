@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti...</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💔</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+
+    <div class="container">
+        <div id="message-container" class="message-container">
+            <!-- Messages will be injected here by JS -->
+        </div>
+
+        <div id="action-container" class="action-container hidden">
+            <h1 class="final-question">¿Me perdonas?</h1>
+            <div class="buttons">
+                <button id="btn-yes" class="btn btn-yes">Sí</button>
+                <button id="btn-no" class="btn btn-no">No</button>
+            </div>
+        </div>
+
+        <div id="celebration-container" class="celebration-container hidden">
+            <h1 class="celebration-text">¡Gracias! Prometo no fallarte nunca y hacerte la mujer más feliz del mundo ❤️</h1>
+            <p class="celebration-subtext">y una cosita más. que siempre siempre siempre te lo demostraré.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
